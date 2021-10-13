@@ -2,7 +2,7 @@ Este es el wiki para el proyecto móvil de vinilos.
 
 **Inception**
 * [Acuerdos de equipo y contrato](https://uniandes-my.sharepoint.com/:w:/r/personal/f_benavidesv_uniandes_edu_co/Documents/Documento.docx?d=w5f0067b03ad94b408ab2959a1f11ad41&csf=1&web=1&e=EMLz8y)
-* [Reunión Semana 1]
+* [Reunión Semana 1](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EYUNrnl3dixFgvMd2-zlf3cB7-YGeOduC9eT80_bgRkg5g?e=LMSxrd)
 * [Backlog Producto](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Backlog-del-Producto)
 
 **Sprint 1**
