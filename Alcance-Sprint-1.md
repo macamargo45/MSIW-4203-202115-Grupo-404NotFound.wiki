@@ -1,4 +1,4 @@
-**Historias del primer sprint
+**Historias del primer sprint**
 
 |ID|Nombre|Resumen|Mock-ups|
 |---|----|-------|-------|
