@@ -1,1 +1,4 @@
-Welcome to the MSIW-4203-202115-Grupo-404NotFound wiki!
+Este es el wiki para el proyecto móvil de vinilos.
+
+**Inception**
+* [Inception]
