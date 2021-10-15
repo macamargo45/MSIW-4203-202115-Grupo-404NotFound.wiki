@@ -1,9 +1,9 @@
 Lista de historias
 
-|ID| Nombre| Resumen| Tareas| Puntos|Sprint|
+|ID| Nombre| Resumen| Tareas| Puntos| Sprint|
 |---|----|-------|-------|-------|-------|
-|HU01|Consultar catálogo de álbumes |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|||Sprint 1|
-|HU02|Consultar información detallada del álbum |Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|||Sprint 1|
+|HU01|Consultar catálogo de álbumes |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|[Crear la vista de catálogo de álbumes](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/1)<br/>[Crear el modelo de catálogo de álbumes. ](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/2)<br/>[Realizar pruebas unitarias](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/3)<br/>[Crear servicio para consumir el API de vinilos](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/4)|8|Sprint 1|
+|HU02|Consultar información detallada del álbum |Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él|[Crear la vista detallada del álbum](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/5)<br/>[Crear el modelo de álbum](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/6)<br/>[Crear link en la vista del catálogo de álbumes para redirigir al detalle](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/7)<br/>[Realizar pruebas unitarias](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/8)|5|Sprint 1|
 |HU03|Consultar el listado de artistas |Como usuario visitante quiero ver el listado de artistas para escoger lo que más me interesan|||Sprint 2|
 |HU04|Consultar la información detallada de un artista |Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él |||Sprint 2|
 |HU05|Consultar listado de coleccionistas |Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese|||Sprint 2|
