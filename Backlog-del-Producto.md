@@ -1,5 +1,7 @@
 Lista de historias
 
+[Mockups navegables](https://www.figma.com/proto/VAkNAjuA5aAdVamaxZlxCF/MISW-4103?node-id=13%3A4599&scaling=scale-down&page-id=0%3A1&starting-point-node-id=13%3A4599)
+
 |ID| Nombre| Resumen| Tareas| Puntos| Sprint|
 |---|----|-------|-------|-------|-------|
 |HU01|Consultar catálogo de álbumes |Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan|[Crear la vista de catálogo de álbumes](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/1)<br/>[Crear el modelo de catálogo de álbumes. ](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/2)<br/>[Realizar pruebas unitarias](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/3)<br/>[Crear servicio para consumir el API de vinilos](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/4)|8|Sprint 1|
