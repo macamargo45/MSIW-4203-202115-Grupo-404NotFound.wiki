@@ -6,6 +6,7 @@ Este es el wiki para el proyecto móvil de vinilos.
 * [Backlog Producto](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Backlog-del-Producto)
 * [Mockups navegables](https://www.figma.com/proto/VAkNAjuA5aAdVamaxZlxCF/MISW-4103?node-id=13%3A4599&scaling=scale-down&page-id=0%3A1&starting-point-node-id=13%3A4599)
 * [Reunión Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EUyGcA-zNPxNtPtXiesCYJwBfZ27Gg6nGyoY0-GH9kMjAw?e=Vv7tpz)
+* [Bitácora de decisiones](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Bit%C3%A1cora-decisiones---Incepci%C3%B3n)
 
 **Sprint 1**
 * [Sprint Backlog](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Alcance-Sprint-1)
