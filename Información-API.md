@@ -2,7 +2,7 @@ URL: https://vinilo-grupo-15.herokuapp.com/
 
 Documentación de los servicios
 
-|Funcionalidad|URL documentacion|
+|Funcionalidad| URL documentación|
 |------|--------|
 |Álbum |https://documenter.getpostman.com/view/8840688/SzmZd1L6|
 |Álbum Banda| https://documenter.getpostman.com/view/8840688/SzmZd1QV|
