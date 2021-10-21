@@ -8,6 +8,7 @@ Este es el wiki para el proyecto móvil de vinilos.
 * [Reunión Semana 2](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EUyGcA-zNPxNtPtXiesCYJwBfZ27Gg6nGyoY0-GH9kMjAw?e=Vv7tpz)
 * [Información API](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Informaci%C3%B3n-API)
 * [Bitácora de decisiones](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Bit%C3%A1cora-decisiones---Incepci%C3%B3n)
+* [Retrospectiva](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Retrospectiva---Incepci%C3%B3n)
 
 **Sprint 1**
 * [Sprint Backlog](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Alcance-Sprint-1)
