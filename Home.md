@@ -15,6 +15,7 @@ Este es el wiki para el proyecto móvil de vinilos.
 * [Reunión Semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EVSIbCN9fZ9Grf5U2ItEhuEBWdDidST_GPOdwTuO7Pz_Aw?e=1qEmQx)
 * [Plan de Pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_monterov_uniandes_edu_co/ETwsSjrjt3BMhb1xd7t2UQEBWcIWGVI3q6ygDyCzSrwHmA?e=dt1FPm)
 * [Documento de Arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/j_monterov_uniandes_edu_co/EXwuzuD6sgFPl6ILpqJcNFcB9U9pogrgwFhM5RnWQOJkcQ?e=CDGXNT)
+* [Reunión semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EXm9WcGy0x1KriDUigEGkPYBmGq_Sm0qaKyDrqDALLnQSQ?e=Ws41qn)
 
 **Sprint 2**
 * [Sprint Backlog](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Alcance-Sprint-2)
