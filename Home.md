@@ -22,6 +22,7 @@ Este es el wiki para el proyecto móvil de vinilos.
 **Sprint 2**
 * [Sprint Backlog](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Alcance-Sprint-2)
 * [Reunión semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EbjYQoXof61GuuTk8LitoAABlfwz3kI8rLMDThX7bDp-jg?e=PKvvRj)
+* [Documento de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/j_monterov_uniandes_edu_co/EU-dke-pXAhPp-D99pJIq8wB6qVEi640Xs3nBnqtRGZCOg?e=PfVtuA)
 
 **Sprint 3**
 * [Sprint Backlog](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Alcance-Sprint-3)
