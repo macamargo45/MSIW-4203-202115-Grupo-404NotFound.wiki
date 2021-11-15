@@ -4,3 +4,4 @@ El backlog de optimizaciones de desempeño para este sprint incluye:
 * Separa la ejecución de las llamadas del API en un thread diferente
 * Implementar cache para las listas de objetos de albumes, músicos y coleccionistas
 * Agregar android:background="@null" a todos los layouts nested que no sean el de la actividad principal.
+* Almacenamiento en cache de las imágenes de los albumes y los artistas
