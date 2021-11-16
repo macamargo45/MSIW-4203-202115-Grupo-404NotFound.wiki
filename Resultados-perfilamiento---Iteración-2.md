@@ -12,11 +12,11 @@
 
 |Criterio| Versión sin mejoras |Versión con mejoras|
 |--------|-------------------|------------------|
-|General|||
-|CPU|||
-|Memoria|||
-|Red|||
-|Energia|||
+|General|![image](https://user-images.githubusercontent.com/78028512/141922144-9e0e7796-c890-41a6-8f31-aea7cef5802a.png)||
+|CPU|![image](https://user-images.githubusercontent.com/78028512/141922294-b7be1c59-162a-4b35-9df2-6bf324835d76.png)||
+|Memoria|![image](https://user-images.githubusercontent.com/78028512/141922375-0756bc74-48af-4fff-9453-9d4c1a1fbf59.png)||
+|Red|![image](https://user-images.githubusercontent.com/78028512/141922431-7f12a300-508e-4dcb-834b-79f1bb226a84.png)||
+|Energia|![image](https://user-images.githubusercontent.com/78028512/141922517-30d0df3c-5a16-4d63-b8b5-ea72b766d7e2.png)||
 
 ##Lista de coleccionistas##
 
