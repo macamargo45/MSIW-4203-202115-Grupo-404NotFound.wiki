@@ -11,7 +11,7 @@ Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 * Cada vez que se ingresa a una de las listas se hace peticiones de red y se recibe información por la red al no estar la información en cache.
 * El thread de Picasso cuando está idle toma una porción fija del procesamiento de CPU
 * La mayoría del gasto de CPU es renderizando las diferentes vistas y layouts. Estos componentes también tienen bastante consumo de memoria
-* Las imágenes que se descargan de internet consumen mucha memoria por tener un tamaño grande por ejemplo 1024*1024, 820*820, 553*564, lo cual hace que consuman mucha memoria
+* Las imágenes que se descargan de internet consumen mucha memoria por tener un tamaño grande por ejemplo 1024x1024, 820x820, 553x564
 * El icono del menú de coleccionistas está tomando bastante memoria, pareciera tener un tamaño más elevado de lo necesario
 * Voltear el dispositivo genera picos de consumo de memoria
 * Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo.
