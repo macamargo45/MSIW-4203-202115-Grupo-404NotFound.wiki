@@ -1,5 +1,25 @@
 Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 
+# Resultados perfilamiento inicial
+
+* [Video con resumen del perfilamiento](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/ETEZ8XRzB3RFoadGgGi-MZgBAu5AYWMyFAJpcJCWsmz6ww?e=tEuKXY)
+* [Video con detalle de memoria y CPU del perfilamiento](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EYfQQ-ecPyJApfVZZkQZ9OQB4i0vCu9XVuBaGAEpS7CPKQ?e=IxF4Ce)
+
+## Conclusiones
+
+* Pico de uso de red al inicio de la aplicación: carga de las imágenes de la lista de albumes, no vuelve a ocurrir dado que por defecto Picasso hace caching de las imágenes, por lo que en los siguientes ingresos a la pantalla de albumes solo se cargan los demás datos del API
+* Cada vez que se ingresa a una de las listas se hace peticiones de red y se recibe información por la red al no estar la información en cache.
+* El thread de Picasso cuando está idle toma una porción fija del procesamiento de CPU
+* La mayoría del gasto de CPU es renderizando las diferentes vistas y layouts. Estos componentes también tienen bastante consumo de memoria
+* Las imágenes que se descargan de internet consumen mucha memoria por tener un tamaño grande por ejemplo 1024*1024, 820*820, 553*564, lo cual hace que consuman mucha memoria
+* El icono del menú de coleccionistas está tomando bastante memoria, pareciera tener un tamaño más elevado de lo necesario
+* Voltear el dispositivo genera picos de consumo de memoria
+* Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo.
+
+# Resultados perfilamiento tras cambios
+
+# Gráficas comparativas de ambos perfilamientos
+
 ## Lista de albumes y detalle de album
 
 **Pasos seguidos:** carga aplicación en lista de albumes, ir al detalle del primer álbum, volcar el teléfono, enderezar el teléfono, volver a la lista de álbumes
