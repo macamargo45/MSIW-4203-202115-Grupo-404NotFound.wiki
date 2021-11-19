@@ -13,13 +13,18 @@ Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 |---|---|
 | ![](https://user-images.githubusercontent.com/78028512/142518654-9878cbfb-bdb4-4636-acf7-6c70f2b25679.png) | ![](https://user-images.githubusercontent.com/78028512/142518798-fdb94c53-0a6a-409b-860f-e611b29d868e.png)|
 
-1. Cada vez que se ingresa a una de las listas se hace peticiones de red y se recibe información por la red al no estar la información en cache.
+2. Cada vez que se ingresa a una de las listas se hace peticiones de red y se recibe información por la red al no estar la información en cache.
 ![](https://user-images.githubusercontent.com/78028512/142519291-598abc73-809d-45d2-b9a8-19f635785cf7.png)
-1. El thread de Picasso cuando está idle toma una porción fija del procesamiento de CPU
-1. La mayoría del gasto de CPU es renderizando las diferentes vistas y layouts. Estos componentes también tienen bastante consumo de memoria
-1. Las imágenes que se descargan de internet consumen mucha memoria por tener un tamaño grande por ejemplo 1024x1024, 820x820, 553x564
-1. El icono del menú de coleccionistas está tomando bastante memoria, pareciera tener un tamaño más elevado de lo necesario
-1. Voltear el dispositivo genera picos de consumo de memoria
-1. Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo.
+3. El thread de Picasso cuando está idle toma una porción fija del procesamiento de CPU
+4. La mayoría del gasto de CPU es renderizando las diferentes vistas y layouts. Estos componentes también tienen bastante consumo de memoria
+<br/>Consumo de CPU: <br/>
+![](https://user-images.githubusercontent.com/78028512/142519967-bf95d795-6b74-404f-b644-35b08c851a0c.png)
+<br/>Consumo de Memoria: <br/>
+5. Las imágenes que se descargan de internet consumen mucha memoria por tener un tamaño grande por ejemplo 1024x1024, 820x820, 553x564
+6. El icono del menú de coleccionistas está tomando bastante memoria, pareciera tener un tamaño más elevado de lo necesario
+7. Voltear el dispositivo genera picos de consumo de memoria
+8. Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo.<br/>
+![](https://user-images.githubusercontent.com/78028512/142520276-e1072742-b20a-40a7-952d-064c2db78f3b.png)
+
 
 # Resultados perfilamiento tras cambios
