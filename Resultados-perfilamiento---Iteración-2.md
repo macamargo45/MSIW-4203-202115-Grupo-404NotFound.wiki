@@ -25,6 +25,6 @@ Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 7. Voltear el dispositivo genera picos de consumo de memoria
 8. Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo.<br/>
 ![](https://user-images.githubusercontent.com/78028512/142520276-e1072742-b20a-40a7-952d-064c2db78f3b.png)
-
+<br/>![](https://user-images.githubusercontent.com/78028512/142520438-7fa9fe84-4e4d-4741-a799-693a66a21a0b.png)
 
 # Resultados perfilamiento tras cambios
