@@ -16,6 +16,7 @@ Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 2. Cada vez que se ingresa a una de las listas se hace peticiones de red y se recibe información por la red al no estar la información en cache.
 ![](https://user-images.githubusercontent.com/78028512/142519291-598abc73-809d-45d2-b9a8-19f635785cf7.png)
 3. El thread de Picasso cuando está idle toma una porción fija del procesamiento de CPU
+![](https://user-images.githubusercontent.com/78028512/142555280-e9054b18-ee23-4bc0-ac12-77513575745b.png)
 4. La mayoría del gasto de CPU es renderizando las diferentes vistas y layouts. Estos componentes también tienen bastante consumo de memoria
 <br/>Consumo de CPU: <br/>
 ![](https://user-images.githubusercontent.com/78028512/142519967-bf95d795-6b74-404f-b644-35b08c851a0c.png)
@@ -24,10 +25,12 @@ Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 <br/>![](https://user-images.githubusercontent.com/78028512/142553772-2676c430-96cd-40d1-be21-a27d5703e67e.png)
 5. Las imágenes que se descargan de internet consumen mucha memoria por tener un tamaño grande por ejemplo 1024x1024, 820x820, 553x564
 <br/>![](https://user-images.githubusercontent.com/78028512/142552918-af4521cf-bc7d-49d4-9c0b-3d5a6318c048.png)
-6. El icono del menú de coleccionistas está tomando bastante memoria, pareciera tener un tamaño más elevado de lo necesario
-7. Voltear el dispositivo genera picos de consumo de memoria
-8. Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo.<br/>
+6. Voltear el dispositivo genera picos de procesamiento
+<br/>![](https://user-images.githubusercontent.com/78028512/142555979-3300034a-1928-4aab-a715-7212bfb0bfc3.png)<br/>
+7. Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo. <br/>
 ![](https://user-images.githubusercontent.com/78028512/142520276-e1072742-b20a-40a7-952d-064c2db78f3b.png)
 <br/>![](https://user-images.githubusercontent.com/78028512/142520438-7fa9fe84-4e4d-4741-a799-693a66a21a0b.png)
+8. El uso de la memoria se estabiliza en alrededor de 110MB
+<br/>![](https://user-images.githubusercontent.com/78028512/142556225-5bc8a4de-76ac-4592-837a-c3de2d540441.png)
 
 # Resultados perfilamiento tras cambios
