@@ -20,7 +20,10 @@ Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 <br/>Consumo de CPU: <br/>
 ![](https://user-images.githubusercontent.com/78028512/142519967-bf95d795-6b74-404f-b644-35b08c851a0c.png)
 <br/>Consumo de Memoria: <br/>
+![](https://user-images.githubusercontent.com/78028512/142553400-b332e79e-6b47-4174-9214-8dfb4dabb679.png)
+<br/>![](https://user-images.githubusercontent.com/78028512/142553772-2676c430-96cd-40d1-be21-a27d5703e67e.png)
 5. Las imágenes que se descargan de internet consumen mucha memoria por tener un tamaño grande por ejemplo 1024x1024, 820x820, 553x564
+<br/>![](https://user-images.githubusercontent.com/78028512/142552918-af4521cf-bc7d-49d4-9c0b-3d5a6318c048.png)
 6. El icono del menú de coleccionistas está tomando bastante memoria, pareciera tener un tamaño más elevado de lo necesario
 7. Voltear el dispositivo genera picos de consumo de memoria
 8. Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo.<br/>
