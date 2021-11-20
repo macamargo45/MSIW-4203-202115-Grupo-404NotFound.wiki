@@ -32,5 +32,7 @@ Perfilamiento fue ejecutado en el emulador Pixel 3a API 30.
 <br/>![](https://user-images.githubusercontent.com/78028512/142520438-7fa9fe84-4e4d-4741-a799-693a66a21a0b.png)
 8. El uso de la memoria se estabiliza en alrededor de 110MB
 <br/>![](https://user-images.githubusercontent.com/78028512/142556225-5bc8a4de-76ac-4592-837a-c3de2d540441.png)
-
+9. En un dispositivo físico la memoria crece sin control cundo se corre la aplicación sin ningún otra aplicación corriendo
+<br/>![image](https://user-images.githubusercontent.com/78028512/142739549-9977226c-d146-4483-a93a-3170115588c3.png)
+<br/>![image](https://user-images.githubusercontent.com/78028512/142739559-2ccad177-8753-48ac-871b-0cb94131ee2d.png)
 # Resultados perfilamiento tras cambios
