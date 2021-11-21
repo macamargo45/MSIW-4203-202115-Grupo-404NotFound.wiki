@@ -27,7 +27,8 @@ Este es el wiki para el proyecto móvil de vinilos.
 * [Plan de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_monterov_uniandes_edu_co/EXM_dCCmPmtJvjlnZ8Q5qQkBW5o6NKCHZkepwi1gSEkD0Q?e=qb3bsb)
 * [Backlog de optimizaciones de desempeño](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Backlog-de-Optimizaciones-de-desempe%C3%B1o)
 * [Reunión semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/Eauwp2KddR1AtEMLMarzyKUBLyoaHs0IneuRm8dtFG4PJw?e=Bxyx2O)
-* [Resultados perfilamiento](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-perfilamiento---Iteraci%C3%B3n-2)
+* [Resultados perfilamiento inicial](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-perfilamiento-Inicial--Iteraci%C3%B3n-2)
+* [Resultados perfilamiento tras cambios](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-perfilamiento-tras-cambio---iteraci%C3%B3n-2)
 
 **Sprint 3**
 * [Sprint Backlog](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Alcance-Sprint-3)
