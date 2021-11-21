@@ -1,6 +1,6 @@
 # Resultados perfilamiento tras cambios
 
-1. Las imágenes se siguen guardando en cache de Picasso, solo que ahora tampoco se hacen llamados para los otros ingresos a las pantallas.<br/>}
+1. Las imágenes se siguen guardando en cache de Picasso, solo que ahora tampoco se hacen llamados para los otros ingresos a las pantallas.<br/>
 
 | Primera visualización de la pantalla de lista de albumes| Segunda visualización de pantalla lista de albumes|
 |---|---|
@@ -19,9 +19,10 @@
 <br/>![](https://user-images.githubusercontent.com/78028512/142781453-25b1c961-ebac-4c92-b24f-9b152e618db0.png)
 
 6. Voltear el dispositivo sigue generando picos de procesamiento
+<br/>![](https://user-images.githubusercontent.com/78028512/142782042-8d87e498-940a-4e44-b839-057398995b81.png)
 
-7. Cada vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, pero inmediatamente vuelven abajo.
-
+7. La primera vez que se ingresa a una pantalla se están generando picos de consumo de capacidad del CPU, sin embargo, un en las siguientes ocasiones en que se ingresa a la pantalla el pico de procesamiento es menor, anteriormente no existia ninguna diferencia entre ambos ingresos. En la imagen los puntos rosados 1 y 3 son la misma pantalla, al igual que los puntos rosados 2 y 4
+<br/<![](https://user-images.githubusercontent.com/78028512/142782092-e4f85cf3-d629-430c-a998-e01a5efbcde8.png)
 
 8. El uso de la memoria se estabiliza en alrededor de 100MB y 90MB, pese a que ahora se tiene el cache el memoria
 ![](https://user-images.githubusercontent.com/78028512/142779537-fc34f7b8-e7c4-4a24-abae-277435174e50.png)
