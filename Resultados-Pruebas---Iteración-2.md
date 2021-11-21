@@ -7,3 +7,4 @@
 ## Pruebas en emulador Nexus 6 con Api 22 (Lollipop)
 
 ## Pruebas en dispositivo físico Samsung S21
+![](https://user-images.githubusercontent.com/78028512/142776381-7487ad71-cea0-447a-a8b6-6bf88be1c186.png)
