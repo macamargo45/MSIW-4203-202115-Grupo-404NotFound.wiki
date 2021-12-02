@@ -38,3 +38,4 @@ Este es el wiki para el proyecto móvil de vinilos.
 * [Reunión Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EVqpZfcbJmlPmA03ePCfRHEB8y9b4hwt6zYG5nyzMGI1og?e=V6pRs3)
 * [Resultados pruebas de accesibilidad inicial](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-pruebas-de-accesibilidad-inicial)
 * [Documento de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/j_monterov_uniandes_edu_co/EfAY7p_eDl9Ni7D_YpdfZqIB4gHZZ3OGyibNX2NorduZKQ?e=iq18We)
+* [Plan de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_monterov_uniandes_edu_co/EUrvrLJNIcxOhNKAFWiUdv4B9q1c1K8kl-ty50LvsB_TPw?e=P2feVL)
