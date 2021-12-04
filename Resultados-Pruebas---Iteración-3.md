@@ -37,6 +37,7 @@ https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/118
 ![](https://user-images.githubusercontent.com/78028512/144724132-cb8a802a-e039-4bed-a607-797f9188f697.png)
 
 ## Pruebas en emulador Nexus 6 con Api 21 (Lollipop)
+![image](https://user-images.githubusercontent.com/78028512/144727950-c46d1416-6da7-448b-869a-43d34937a9a0.png)
 
 ## Pruebas en dispositivo físico Samsung S21
 ![](https://user-images.githubusercontent.com/78028512/144724434-a5664664-25c4-4ed1-87c5-eeb8eabac1c9.png)
