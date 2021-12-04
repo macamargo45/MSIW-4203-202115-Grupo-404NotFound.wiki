@@ -5,6 +5,9 @@
 * [Perfilamiento de la aplicación al final del sprint](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Finales-Perfilamiento-aplicaci%C3%B3n-Iteraci%C3%B3n-3)
 
 # Pruebas de accesibilidad
+* [Resultados pruebas de accesibilidad inicial](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-pruebas-de-accesibilidad-inicial)
+* [Resultados pruebas de accesibilidad - ajustes](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-pruebas-de-accesibilidad-ajustes)
+
 
 # Pruebas E2E
 ## Pruebas en emulador Pixel 3A API 30x86
