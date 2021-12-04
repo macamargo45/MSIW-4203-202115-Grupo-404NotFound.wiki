@@ -1,7 +1,18 @@
 # Pruebas exploratorias
 
-# Pruebas de rendimiento
+# Pruebas de Desempeño
+* Reporte del Code analizer
+* [Perfilamiento de la aplicación al final del sprint](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Finales-Perfilamiento-aplicaci%C3%B3n-Iteraci%C3%B3n-3)
 
 # Pruebas de accesibilidad
 
 # Pruebas E2E
+## Pruebas en emulador Pixel 3A API 30x86
+![](https://user-images.githubusercontent.com/78028512/144723401-4ae26cd9-005e-4ff2-bfd2-b67eee41c564.png)
+
+## Pruebas en emulador 10.1”WXGA (Tablet) con API 26 Imagen Intel x86_64
+![](https://user-images.githubusercontent.com/78028512/144724132-cb8a802a-e039-4bed-a607-797f9188f697.png)
+
+## Pruebas en emulador Nexus 6 con Api 21 (Lollipop)
+
+## Pruebas en dispositivo físico Samsung S21
