@@ -1,4 +1,12 @@
 # Pruebas exploratorias
+## Pruebas aleatorias
+Se realizaron alrededor de 5 rondas de pruebas aleatorias con los siguientes parametros
+| ID   | Nombre                        | resumen                      |
+|------|-------------------------------|------------------------------|
+| HU01 | Consultar catálogo de álbumes | https://youtu.be/6fDMOA2yLcA |
+| HU02 | 04/09/2021                    | https://youtu.be/f_dp5-5g_nE |
+| HU03 | 07/09/2021                    | https://youtu.be/mqIOipjK6o0 |
+| HU04 | 09/09/2021                    | https://youtu.be/rgR-MK40fpI |
 
 # Pruebas de Desempeño
 * [Reporte del Code analizer](https://uniandes-my.sharepoint.com/:u:/g/personal/j_monterov_uniandes_edu_co/EfhvWjXHpn1LrjETgKiNVXMBvHNLIshQ7a-XR2ey06ugeQ?e=heOn4g)
