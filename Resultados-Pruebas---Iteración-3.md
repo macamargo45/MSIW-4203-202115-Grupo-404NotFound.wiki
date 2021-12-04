@@ -16,3 +16,4 @@
 ## Pruebas en emulador Nexus 6 con Api 21 (Lollipop)
 
 ## Pruebas en dispositivo físico Samsung S21
+![](https://user-images.githubusercontent.com/78028512/144724434-a5664664-25c4-4ed1-87c5-eeb8eabac1c9.png)
