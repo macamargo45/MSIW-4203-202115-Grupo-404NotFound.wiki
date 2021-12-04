@@ -1,7 +1,7 @@
 # Pruebas exploratorias
 
 # Pruebas de Desempeño
-* Reporte del Code analizer
+* [Reporte del Code analizer](https://uniandes-my.sharepoint.com/:u:/g/personal/j_monterov_uniandes_edu_co/EfhvWjXHpn1LrjETgKiNVXMBvHNLIshQ7a-XR2ey06ugeQ?e=heOn4g)
 * [Perfilamiento de la aplicación al final del sprint](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Finales-Perfilamiento-aplicaci%C3%B3n-Iteraci%C3%B3n-3)
 
 # Pruebas de accesibilidad
