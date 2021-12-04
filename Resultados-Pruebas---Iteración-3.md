@@ -11,6 +11,7 @@ Se realizaron alrededor de 5 rondas de pruebas aleatorias con los siguientes par
 
 Se hallaron un total de 3 defectos que causan el cierre inesperado de la aplicación de los cuales 2 fueron capaces de ser reproducidos.
 
+### Defectos
 https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/120
 https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/121
 https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/118
