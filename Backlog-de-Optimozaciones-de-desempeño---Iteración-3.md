@@ -1,0 +1,2 @@
+* Lo único que tomó cambios fue el code analizer que detectó varios detalles sobre las pantallas recientemente agregadas.
+* Los resultados del perfilamiento tras agregar las historias de la iteración 3 fueron muy similares a los de la iteración 2, por lo que no se hicieron cambios de optimización adicionales
