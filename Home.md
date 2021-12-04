@@ -44,3 +44,4 @@ Este es el wiki para el proyecto móvil de vinilos.
 * [Resultados Perfilamiento Inicial aplicación](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Iniciales-Perfilamiento-aplicaci%C3%B3n---Iteraci%C3%B3n-3)
 * [Resultados Perfilamiento final aplicación](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Finales-Perfilamiento-aplicaci%C3%B3n-Iteraci%C3%B3n-3)
 * [Resultados de las pruebas](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Pruebas---Iteraci%C3%B3n-3)
+* [Resultados de pruebas exploratorias](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-de-pruebas-exploratorias)
