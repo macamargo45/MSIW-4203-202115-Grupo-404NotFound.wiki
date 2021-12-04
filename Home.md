@@ -41,6 +41,6 @@ Este es el wiki para el proyecto móvil de vinilos.
 * [Documento de arquitectura](https://uniandes-my.sharepoint.com/:w:/g/personal/j_monterov_uniandes_edu_co/EfAY7p_eDl9Ni7D_YpdfZqIB4gHZZ3OGyibNX2NorduZKQ?e=iq18We)
 * [Plan de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/j_monterov_uniandes_edu_co/EUrvrLJNIcxOhNKAFWiUdv4B9q1c1K8kl-ty50LvsB_TPw?e=P2feVL)
 * [Reunión Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/j_monterov_uniandes_edu_co/EU83eyWhdHdIqyxeNN0uc5ABKToOwGDzYH-BVpf-XC6IgQ?e=mMXUVV)
-* [Resultados Perfilamiento Inicial aplicación](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Iniciales-Perfilamiento-aplicaci%C3%B3n---Iteraci%C3%B3n-3)
 * [Resultados Perfilamiento final aplicación](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Finales-Perfilamiento-aplicaci%C3%B3n-Iteraci%C3%B3n-3)
+* [Backlog de optimizaciones de desempeño](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Backlog-de-Optimozaciones-de-desempe%C3%B1o---Iteraci%C3%B3n-3)
 * [Resultados de las pruebas](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Pruebas---Iteraci%C3%B3n-3)
