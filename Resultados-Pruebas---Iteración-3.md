@@ -7,7 +7,7 @@ Se realizaron alrededor de 5 rondas de pruebas aleatorias con los siguientes par
 | PA02 | adb shell monkey -p com.example.vinilos -s 1638965241948 -v 10000                 | 1                 |
 | PA03 | adb shell monkey -p com.example.vinilos -s 1639022730282 -v 100000                | 0                 |
 | PA04 | adb shell monkey -p com.example.vinilos -s 1639567700758 -v 10000                 | 0                 |
-
+| PA05 | adb shell monkey -p com.example.vinilos -s 1639175186835 -v 10000                 | 1                 |
 # Pruebas de Desempeño
 * [Reporte del Code analizer](https://uniandes-my.sharepoint.com/:u:/g/personal/j_monterov_uniandes_edu_co/EfhvWjXHpn1LrjETgKiNVXMBvHNLIshQ7a-XR2ey06ugeQ?e=heOn4g)
 * [Perfilamiento de la aplicación al final del sprint](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Finales-Perfilamiento-aplicaci%C3%B3n-Iteraci%C3%B3n-3)
