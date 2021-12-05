@@ -17,8 +17,11 @@ https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/121
 https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/issues/118
 
 ## Pruebas sistematicas
+Se corrieron pruebas sistematicas usando test lab de los cuales podemos destacar los siguientes resultados:
 
-
+### Advertencias
+El uso en la aplicación de interfaces fuera del Android SDK, que pueden causar problemas de compatibilidad si estas son vetadas o deprecadas en versiones futuras de Android.
+![](https://user-images.githubusercontent.com/78863809/144729959-28d11c20-fcc9-4e68-aeba-193f62e722f6.png)
 
 # Pruebas de Desempeño
 * [Reporte del Code analizer](https://uniandes-my.sharepoint.com/:u:/g/personal/j_monterov_uniandes_edu_co/EfhvWjXHpn1LrjETgKiNVXMBvHNLIshQ7a-XR2ey06ugeQ?e=heOn4g)
