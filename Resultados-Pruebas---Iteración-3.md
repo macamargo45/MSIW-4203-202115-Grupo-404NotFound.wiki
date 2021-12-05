@@ -23,6 +23,10 @@ Se corrieron pruebas sistematicas usando test lab de los cuales podemos destacar
 El uso en la aplicación de interfaces fuera del Android SDK, que pueden causar problemas de compatibilidad si estas son vetadas o deprecadas en versiones futuras de Android.
 ![](https://user-images.githubusercontent.com/78863809/144729959-28d11c20-fcc9-4e68-aeba-193f62e722f6.png)
 
+### Mapa de la aplicación
+La herramienta fue capaz de generar un mapa de la aplicación dónde no se observan defectos visuales.
+![](https://user-images.githubusercontent.com/78863809/144730002-d223012a-3f90-441d-a1ac-24e13c5ad99d.png)
+
 # Pruebas de Desempeño
 * [Reporte del Code analizer](https://uniandes-my.sharepoint.com/:u:/g/personal/j_monterov_uniandes_edu_co/EfhvWjXHpn1LrjETgKiNVXMBvHNLIshQ7a-XR2ey06ugeQ?e=heOn4g)
 * [Perfilamiento de la aplicación al final del sprint](https://github.com/macamargo45/MSIW-4203-202115-Grupo-404NotFound/wiki/Resultados-Finales-Perfilamiento-aplicaci%C3%B3n-Iteraci%C3%B3n-3)
