@@ -25,7 +25,7 @@ El uso en la aplicación de interfaces fuera del Android SDK, que pueden causar 
 
 ### Mapa de la aplicación
 La herramienta fue capaz de generar un mapa de la aplicación dónde no se observan defectos visuales.
-![](https://user-images.githubusercontent.com/78863809/144730002-d223012a-3f90-441d-a1ac-24e13c5ad99d.png)
+[![](https://user-images.githubusercontent.com/78863809/144730002-d223012a-3f90-441d-a1ac-24e13c5ad99d.png)](https://user-images.githubusercontent.com/78863809/144730002-d223012a-3f90-441d-a1ac-24e13c5ad99d.png)
 
 # Pruebas de Desempeño
 * [Reporte del Code analizer](https://uniandes-my.sharepoint.com/:u:/g/personal/j_monterov_uniandes_edu_co/EfhvWjXHpn1LrjETgKiNVXMBvHNLIshQ7a-XR2ey06ugeQ?e=heOn4g)
